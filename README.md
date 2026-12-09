@@ -1,4 +1,4 @@
-# Kernel Core Scaffold
+# Kernel Core
 
 This archive contains the initial freestanding C headers and core implementations:
 
